@@ -1,0 +1,48 @@
+/* ===== PROPERTIES SECTION STYLES ===== */
+.properties {
+  background: linear-gradient(180deg, #fafafa 0%, #f5f5f5 100%);
+  padding: 6rem 2rem;
+}
+
+.properties-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.properties-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2.5rem;
+  grid-auto-rows: 1fr;
+}
+
+/* Stagger animation for grid items is handled by GSAP */
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+  .properties-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .properties {
+    padding: 4rem 1rem;
+  }
+
+  .properties-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .properties {
+    padding: 3rem 1rem;
+  }
+
+  .properties-grid {
+    gap: 1rem;
+  }
+}

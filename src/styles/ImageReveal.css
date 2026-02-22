@@ -1,0 +1,109 @@
+/* ===== IMAGE REVEAL STYLES ===== */
+
+.image-reveal {
+  background: #f5f5f5;
+  padding: 6rem 2rem;
+}
+
+.reveal-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Section Title */
+.reveal-section-title {
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 700;
+  color: #1a1a1a;
+  text-align: center;
+  margin-bottom: 3rem;
+  font-family: 'Georgia', serif;
+  letter-spacing: 1px;
+}
+
+/* Grid Layout */
+.reveal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 3rem;
+}
+
+/* Reveal Item */
+.reveal-item {
+  overflow: hidden;
+  border-radius: 12px;
+  cursor: pointer;
+  position: relative;
+  background: white;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Image with Clip Path for Reveal */
+.reveal-image {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  display: block;
+  background: linear-gradient(135deg, #e0e0e0 0%, #f5f5f5 100%);
+  will-change: clip-path, transform;
+}
+
+/* Title Below Image */
+.reveal-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  padding: 1.5rem;
+  text-align: center;
+  background: white;
+  font-family: 'Georgia', serif;
+  letter-spacing: 0.5px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+  .reveal-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .image-reveal {
+    padding: 4rem 1rem;
+  }
+
+  .reveal-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .reveal-image {
+    height: 300px;
+  }
+
+  .reveal-section-title {
+    margin-bottom: 2rem;
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .image-reveal {
+    padding: 2rem 1rem;
+  }
+
+  .reveal-image {
+    height: 250px;
+  }
+
+  .reveal-title {
+    font-size: 1.2rem;
+    padding: 1rem;
+  }
+
+  .reveal-section-title {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+}
